@@ -29,7 +29,7 @@ Provides a high-level view of supply chain operations.
 - Rejection Rate
 - Total Target Spend
 
-<img src="Supply Chain Analytics.png" alt="Alt text description" width="500">
+<img src="Supply Chain Analytics.png" alt="Alt text description" width="1080">
 
 
 
@@ -44,7 +44,7 @@ Evaluates supplier reliability and overall performance.
 - Purchase Price Variance
 - Supplier Risk Level
 
-<img src="Supplier & Procurement Performance.png" alt="Alt text description" width="500">
+<img src="Supplier & Procurement Performance.png" alt="Alt text description" width="1080">
 
 ### 3. Logistics Performance
 Focuses on transportation efficiency and delivery operations.
@@ -57,7 +57,7 @@ Focuses on transportation efficiency and delivery operations.
 - Delivery SLA Gap
 - Carrier Performance
 
-<img src="Logistic & Delivery Performance.png" alt="Alt text description" width="500">
+<img src="Logistic & Delivery Performance.png" alt="Alt text description" width="1080">
 
 
 ### 4. Expenditure Analytics
